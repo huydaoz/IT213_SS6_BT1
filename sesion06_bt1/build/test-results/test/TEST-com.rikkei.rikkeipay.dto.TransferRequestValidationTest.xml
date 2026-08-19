@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Kiểm thử Validation trên TransferRequest DTO" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-08-19T13:11:17" hostname="DESKTOP-EA8PC6A" time="0.181">
+  <properties/>
+  <testcase name="Should pass validation when all fields are valid" classname="com.rikkei.rikkeipay.dto.TransferRequestValidationTest" time="0.146"/>
+  <testcase name="Should fail validation when senderAccountId or description is blank" classname="com.rikkei.rikkeipay.dto.TransferRequestValidationTest" time="0.009"/>
+  <testcase name="Should fail validation when receiverAccountNumber is blank or contains letters" classname="com.rikkei.rikkeipay.dto.TransferRequestValidationTest" time="0.004"/>
+  <testcase name="Should pass validation when amount is strictly greater than 10,000 VND" classname="com.rikkei.rikkeipay.dto.TransferRequestValidationTest" time="0.002"/>
+  <testcase name="Should fail validation when bankCode is not in allowed list" classname="com.rikkei.rikkeipay.dto.TransferRequestValidationTest" time="0.005"/>
+  <testcase name="Should fail validation when amount is less than or equal to 10,000 VND" classname="com.rikkei.rikkeipay.dto.TransferRequestValidationTest" time="0.005"/>
+  <system-out><![CDATA[20:11:17.478 [Test worker] INFO org.hibernate.validator.internal.util.Version -- HV000001: Hibernate Validator 8.0.1.Final
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
